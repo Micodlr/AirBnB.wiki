@@ -52,7 +52,7 @@ Returns the information about the current user that is logged in.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: "/users/:id
+  * URL: /users/:id
   * Body: none
 
 * Successful Response
@@ -454,7 +454,7 @@ Create and return a new image for a spot specified by id.
 * Require proper authorization: Spot must belong to the current user
 * Request
   * Method: PATCH
-  * URL: /spots/:spotId
+  * URL: /spots/:spotId/images
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -820,7 +820,7 @@ Create and return a new image for a review specified by id.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: POST
-  * URL: images/reviews/:reviewId
+  * URL: reviews/:reviewId/images
   * Headers:
     * Content-Type: application/json
   * Body:
