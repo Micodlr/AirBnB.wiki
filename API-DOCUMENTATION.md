@@ -52,7 +52,7 @@ Returns the information about the current user that is logged in.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /users/:id
+  * URL: /api/user
   * Body: none
 
 * Successful Response
@@ -453,7 +453,7 @@ Create and return a new image for a spot specified by id.
 * Require Authentication: true
 * Require proper authorization: Spot must belong to the current user
 * Request
-  * Method: PATCH
+  * Method: POST
   * URL: /spots/:spotId/images
   * Headers:
     * Content-Type: application/json
@@ -588,7 +588,7 @@ Deletes an existing spot.
 * Require proper authorization: Spot must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /spots/:id
+  * URL: /spots/:spotId
   * Body: none
 
 * Successful Response
@@ -626,7 +626,7 @@ Returns all the reviews written by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /users/:userId/reviews
+  * URL: /api/user/reviews
   * Body: none
 
 * Successful Response
@@ -879,7 +879,7 @@ Update and return an existing review.
 * Require Authentication: true
 * Require proper authorization: Review must belong to the current user
 * Request
-  * Method: PATCH
+  * Method: PUT
   * URL: /reviews/:reviewId
   * Headers:
     * Content-Type: application/json
@@ -986,7 +986,7 @@ Return all the bookings that the current user has made.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /users/:userId/bookings
+  * URL: /user/bookings
   * Body: none
 
 * Successful Response
