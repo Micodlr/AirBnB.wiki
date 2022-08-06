@@ -2,7 +2,9 @@
 
 ## Database Schema Design
 
-`<insert database schema design here>`
+
+![Screen Shot 2022-08-06 at 11 25 48 AM](https://user-images.githubusercontent.com/63214473/183262395-03af8ec8-774c-4d43-aefd-5f6216930f30.png)
+
 
 ## API Documentation
 
